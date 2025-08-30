@@ -31,10 +31,6 @@ All pages are static (`HTML`, `CSS`, `JS`) — no backend or database integratio
         { username: "admin", password: "admin" } // default test user
       ];
       ```
-    - This list can be **extended** with more test users if needed:
-      ```js
-      users.push({ username: "john", password: "doe123" });
-      ```
   - **Login behavior**:
     - If provided credentials match a user in the array → login succeeds → redirect to **Dashboard**.
     - Otherwise → shows **"Login failed"** message.
